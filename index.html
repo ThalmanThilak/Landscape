@@ -1,0 +1,995 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="meta.title">Gärtner & Landschaftsbau Hockenheim | Garten-und Landschaftsbau</title>
+    <meta name="description" content="Professioneller Garten- und Landschaftsbau in Hockenheim. 10+ Jahre Erfahrung, Festpreisgarantie. ✓ Gartengestaltung ✓ Pflege ✓ Modern & Kreativ." data-i18n="meta.description">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "LocalBusiness",
+        "name": "Garten-und Landschaftsbau",
+        "image": "https://kimi-web-img.moonshot.cn/img/lucklandscaping.com/902f074229238a1e9187a0e24255be605ee6fc41.webp",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "Gabelsbergerstraße 33",
+            "addressLocality": "Hockenheim",
+            "postalCode": "68766",
+            "addressRegion": "Baden-Württemberg",
+            "addressCountry": "DE"
+        },
+        "geo": {
+            "@type": "GeoCoordinates",
+            "latitude": 49.326470833029816,
+            "longitude": 8.551884431137086
+        },
+        "telephone": "+4915752680641",
+        "priceRange": "€€",
+        "openingHours": "Mo-Fr 08:00-18:00",
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "3.0",
+            "reviewCount": "2"
+        },
+        "areaServed": {
+            "@type": "GeoCircle",
+            "geoMidpoint": {
+                "@type": "GeoCoordinates",
+                "latitude": 49.326470833029816,
+                "longitude": 8.551884431137086
+            },
+            "geoRadius": "25000"
+        }
+    }
+    </script>
+    <style>
+        :root {
+            --color-deep-forest: #1B4332;
+            --color-forest: #2D6A4F;
+            --color-sage: #52B788;
+            --color-mint: #D8F3DC;
+            --color-terracotta: #E07A5F;
+            --color-sand: #F2E8CF;
+            --color-charcoal: #3D405B;
+            --color-white: #FFFFFF;
+            --font-heading: 'Cormorant Garamond', serif;
+            --font-body: 'Work Sans', sans-serif;
+            --transition-smooth: cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: var(--font-body);
+            background-color: var(--color-sand);
+            color: var(--color-charcoal);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4 {
+            font-family: var(--font-heading);
+            font-weight: 600;
+            line-height: 1.2;
+        }
+        h1 { font-size: clamp(2.5rem, 5vw, 4rem); }
+        h2 { font-size: clamp(2rem, 4vw, 3rem); color: var(--color-deep-forest); }
+        h3 { font-size: clamp(1.5rem, 3vw, 2rem); }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.5rem;
+            padding: 1rem 2rem;
+            background-color: var(--color-terracotta);
+            color: var(--color-white);
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: 500;
+            transition: all 0.3s var(--transition-smooth);
+            border: none;
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+            min-height: 44px;
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 20px rgba(224, 122, 95, 0.3);
+        }
+        .btn-secondary {
+            background-color: transparent;
+            border: 2px solid var(--color-deep-forest);
+            color: var(--color-deep-forest);
+        }
+        .btn-secondary:hover {
+            background-color: var(--color-deep-forest);
+            color: var(--color-white);
+        }
+        nav {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            z-index: 1000;
+            padding: 1.5rem 0;
+            transition: all 0.4s var(--transition-smooth);
+        }
+        nav.scrolled {
+            background: rgba(242, 232, 207, 0.85);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            box-shadow: 0 2px 20px rgba(0,0,0,0.05);
+            padding: 1rem 0;
+        }
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 2rem;
+        }
+        .logo {
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--color-deep-forest);
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .nav-links {
+            display: flex;
+            gap: 2rem;
+            align-items: center;
+            list-style: none;
+        }
+        .nav-links a {
+            text-decoration: none;
+            color: var(--color-charcoal);
+            font-weight: 500;
+            position: relative;
+            transition: color 0.3s;
+            min-height: 44px;
+            display: flex;
+            align-items: center;
+        }
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background-color: var(--color-terracotta);
+            transition: width 0.3s var(--transition-smooth);
+        }
+        .nav-links a:hover::after { width: 100%; }
+        .lang-toggle {
+            background: var(--color-deep-forest);
+            color: white;
+            border: none;
+            padding: 0.5rem 1rem;
+            border-radius: 20px;
+            cursor: pointer;
+            font-family: var(--font-body);
+            font-weight: 500;
+            transition: all 0.3s;
+            min-height: 44px;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+        .lang-toggle:hover { background: var(--color-terracotta); }
+        .lang-indicator {
+            font-size: 0.75rem;
+            opacity: 0.8;
+        }
+        .hero {
+            min-height: 100vh;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            padding-top: 80px;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero-content {
+            padding: 4rem 2rem 4rem 10%;
+            z-index: 2;
+            animation: fadeUp 1s var(--transition-smooth);
+        }
+        .hero-tag {
+            display: inline-block;
+            padding: 0.5rem 1rem;
+            background: rgba(82, 183, 136, 0.2);
+            color: var(--color-deep-forest);
+            border-radius: 20px;
+            font-size: 0.875rem;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+            letter-spacing: 0.05em;
+            text-transform: uppercase;
+        }
+        .hero h1 {
+            color: var(--color-deep-forest);
+            margin-bottom: 1.5rem;
+            font-style: italic;
+        }
+        .hero p {
+            font-size: 1.25rem;
+            color: var(--color-charcoal);
+            margin-bottom: 2rem;
+            max-width: 500px;
+            opacity: 0.9;
+        }
+        .hero-buttons {
+            display: flex;
+            gap: 1rem;
+            flex-wrap: wrap;
+        }
+        .hero-visual {
+            position: relative;
+            height: 100%;
+            min-height: 600px;
+        }
+        .hero-image {
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            clip-path: polygon(15% 0, 100% 0, 100% 100%, 0% 100%);
+        }
+        .floating-card {
+            position: absolute;
+            bottom: 10%;
+            left: -50px;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 1.5rem;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            z-index: 3;
+            animation: float 6s ease-in-out infinite;
+        }
+        .rating-badge {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            margin-top: 0.5rem;
+        }
+        .stars { color: #FFB800; }
+        @keyframes fadeUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-20px); }
+        }
+        @keyframes gradientShift {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(-30px, 30px) scale(1.1); }
+        }
+        .services {
+            padding: 6rem 0;
+            background: var(--color-white);
+        }
+        .section-header {
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        .section-header p {
+            color: var(--color-sage);
+            font-weight: 600;
+            text-transform: uppercase;
+            letter-spacing: 0.1em;
+            margin-bottom: 0.5rem;
+        }
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 2rem;
+        }
+        .service-card {
+            background: var(--color-sand);
+            border-radius: 24px;
+            overflow: hidden;
+            transition: all 0.4s var(--transition-smooth);
+            position: relative;
+        }
+        .service-card:nth-child(2) { transform: translateY(40px); }
+        .service-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 30px 60px rgba(27, 67, 50, 0.15);
+        }
+        .service-card:nth-child(2):hover { transform: translateY(30px); }
+        .service-image {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            transition: transform 0.6s var(--transition-smooth);
+        }
+        .service-card:hover .service-image { transform: scale(1.05); }
+        .service-content { padding: 2rem; }
+        .service-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--color-deep-forest);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.5rem;
+            margin-bottom: 1rem;
+        }
+        .process {
+            padding: 6rem 0;
+            background: linear-gradient(to bottom, var(--color-white), var(--color-sand));
+            position: relative;
+        }
+        .process-timeline {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            margin-top: 4rem;
+        }
+        .process-timeline::before {
+            content: '';
+            position: absolute;
+            top: 40px;
+            left: 10%;
+            right: 10%;
+            height: 2px;
+            background: linear-gradient(to right, var(--color-sage), var(--color-terracotta));
+        }
+        .process-step {
+            flex: 1;
+            text-align: center;
+            position: relative;
+            padding: 0 1rem;
+        }
+        .step-number {
+            width: 80px;
+            height: 80px;
+            background: var(--color-white);
+            border: 3px solid var(--color-sage);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-family: var(--font-heading);
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--color-deep-forest);
+            margin: 0 auto 1.5rem;
+            position: relative;
+            z-index: 2;
+            transition: all 0.3s;
+        }
+        .process-step:hover .step-number {
+            background: var(--color-deep-forest);
+            color: white;
+            transform: scale(1.1);
+        }
+        .why-us {
+            padding: 6rem 0;
+            background: var(--color-deep-forest);
+            color: var(--color-white);
+            position: relative;
+            overflow: hidden;
+        }
+        .why-us::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            right: -20%;
+            width: 600px;
+            height: 600px;
+            background: radial-gradient(circle, rgba(82, 183, 136, 0.3), transparent);
+            border-radius: 50%;
+            animation: gradientShift 10s ease-in-out infinite;
+        }
+        .why-us h2 {
+            color: var(--color-sand);
+            text-align: center;
+            margin-bottom: 4rem;
+        }
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 3rem;
+            position: relative;
+            z-index: 2;
+        }
+        .feature {
+            text-align: center;
+            padding: 2rem;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 20px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s;
+        }
+        .feature:hover {
+            background: rgba(255, 255, 255, 0.1);
+            transform: translateY(-5px);
+        }
+        .feature-icon { font-size: 3rem; margin-bottom: 1rem; }
+        .contact {
+            padding: 6rem 0;
+            background: var(--color-sand);
+        }
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            align-items: start;
+        }
+        .contact-info h2 { margin-bottom: 2rem; }
+        .info-card {
+            background: var(--color-white);
+            padding: 1.5rem;
+            border-radius: 20px;
+            margin-bottom: 1.5rem;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+            display: flex;
+            align-items: flex-start;
+            gap: 1rem;
+            transition: transform 0.3s;
+        }
+        .info-card:hover { transform: translateX(5px); }
+        .info-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--color-sage);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.25rem;
+            flex-shrink: 0;
+        }
+        .map-container {
+            border-radius: 24px;
+            overflow: hidden;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            height: 100%;
+            min-height: 600px;
+            position: sticky;
+            top: 100px;
+        }
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+            filter: grayscale(20%) contrast(1.1);
+        }
+        .contact-form {
+            background: var(--color-white);
+            padding: 2rem;
+            border-radius: 24px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            margin-top: 2rem;
+        }
+        .form-group { margin-bottom: 1.5rem; }
+        .form-group label {
+            display: block;
+            margin-bottom: 0.5rem;
+            font-weight: 500;
+            color: var(--color-charcoal);
+        }
+        .form-group input,
+        .form-group textarea,
+        .form-group select {
+            width: 100%;
+            padding: 1rem;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            font-family: var(--font-body);
+            transition: border-color 0.3s;
+            min-height: 44px;
+        }
+        .form-group input:focus,
+        .form-group textarea:focus,
+        .form-group select:focus {
+            outline: none;
+            border-color: var(--color-sage);
+        }
+        .honeypot { display: none !important; }
+        footer {
+            background: var(--color-charcoal);
+            color: var(--color-white);
+            padding: 3rem 0 1rem;
+            text-align: center;
+        }
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 2rem;
+            margin-bottom: 2rem;
+            flex-wrap: wrap;
+        }
+        .footer-links a {
+            color: var(--color-sand);
+            text-decoration: none;
+            transition: color 0.3s;
+            min-height: 44px;
+            display: flex;
+            align-items: center;
+        }
+        .footer-links a:hover { color: var(--color-terracotta); }
+        .footer-bottom {
+            border-top: 1px solid rgba(255,255,255,0.1);
+            padding-top: 2rem;
+            margin-top: 2rem;
+            font-size: 0.875rem;
+            opacity: 0.7;
+        }
+        @media (max-width: 968px) {
+            .hero { grid-template-columns: 1fr; }
+            .hero-visual {
+                min-height: 400px;
+                order: -1;
+            }
+            .hero-image { clip-path: polygon(0 20%, 100% 0, 100% 100%, 0% 100%); }
+            .floating-card { left: 20px; bottom: 20px; }
+            .services-grid { grid-template-columns: 1fr; }
+            .service-card:nth-child(2) { transform: none; }
+            .process-timeline { flex-direction: column; gap: 3rem; }
+            .process-timeline::before { display: none; }
+            .features-grid { grid-template-columns: 1fr; }
+            .contact-wrapper { grid-template-columns: 1fr; }
+            .map-container { position: relative; top: 0; min-height: 400px; }
+            .nav-links { 
+                display: none; 
+                position: absolute;
+                top: 100%;
+                left: 0;
+                right: 0;
+                background: var(--color-sand);
+                flex-direction: column;
+                padding: 2rem;
+                box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+            }
+            .nav-links.active { display: flex; }
+            .mobile-menu-btn {
+                display: flex;
+                background: none;
+                border: none;
+                font-size: 1.5rem;
+                cursor: pointer;
+                color: var(--color-deep-forest);
+                min-height: 44px;
+                min-width: 44px;
+                align-items: center;
+                justify-content: center;
+            }
+        }
+        @media (min-width: 969px) {
+            .mobile-menu-btn { display: none; }
+        }
+        @media (max-width: 480px) {
+            .hero-content { padding: 2rem 1.5rem; }
+            .container { padding: 0 1rem; }
+            .btn { width: 100%; justify-content: center; }
+            .floating-card { position: relative; left: 0; bottom: 0; margin: 1rem; animation: none; }
+        }
+        .reveal {
+            opacity: 0;
+            transform: translateY(30px);
+            transition: all 0.8s var(--transition-smooth);
+        }
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .sr-only {
+            position: absolute;
+            width: 1px;
+            height: 1px;
+            padding: 0;
+            margin: -1px;
+            overflow: hidden;
+            clip: rect(0,0,0,0);
+            border: 0;
+        }
+        :focus-visible {
+            outline: 3px solid var(--color-terracotta);
+            outline-offset: 2px;
+        }
+        @media print {
+            nav, .hero-buttons, .map-container { display: none; }
+            .hero { min-height: auto; padding-top: 0; }
+        }
+    </style>
+</head>
+<body>
+    <nav id="navbar" role="navigation" aria-label="Hauptnavigation">
+        <div class="nav-container">
+            <a href="#" class="logo" aria-label="Garten-und Landschaftsbau Home">
+                <span>🌿</span>
+                <span>Garten-und Landschaftsbau</span>
+            </a>
+            <button class="mobile-menu-btn" aria-label="Menü öffnen" onclick="toggleMobileMenu()">☰</button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#services" data-i18n="nav.services">Leistungen</a></li>
+                <li><a href="#process" data-i18n="nav.process">Ablauf</a></li>
+                <li><a href="#why-us" data-i18n="nav.whyUs">Warum wir</a></li>
+                <li><a href="#contact" data-i18n="nav.contact">Kontakt</a></li>
+                <li>
+                    <button class="lang-toggle" onclick="toggleLanguage()" aria-label="Sprache wechseln">
+                        <span class="lang-indicator" id="currentLang">DE</span>
+                        <span>🌐</span>
+                    </button>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="hero" role="banner">
+        <div class="hero-content">
+            <span class="hero-tag" data-i18n="hero.tag">10+ Jahre Erfahrung in Hockenheim</span>
+            <h1 data-i18n="hero.title">Ihr Garten, unsere Leidenschaft</h1>
+            <p data-i18n="hero.description">Professioneller Garten- und Landschaftsbau mit Festpreisgarantie. Wir verwandeln Ihre Außenanlagen in moderne, kreative Wohlfühloasen.</p>
+            <div class="hero-buttons">
+                <a href="tel:+4915752680641" class="btn magnetic-btn" aria-label="Jetzt anrufen">
+                    <span>📞</span>
+                    <span data-i18n="hero.ctaCall">Jetzt anrufen</span>
+                </a>
+                <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaConsult">Beratungstermin</a>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <img src="https://kimi-web-img.moonshot.cn/img/lucklandscaping.com/902f074229238a1e9187a0e24255be605ee6fc41.webp" alt="Professioneller Gärtner bei der Landschaftsgestaltung in Hockenheim" class="hero-image" loading="eager" width="800" height="600">
+            <div class="floating-card" role="complementary" aria-label="Bewertungen">
+                <strong data-i18n="hero.ratingTitle">Bewertung</strong>
+                <div class="rating-badge">
+                    <span class="stars" aria-label="3 von 5 Sternen">★★★☆☆</span>
+                    <span>3.0 (2 <span data-i18n="hero.reviews">Bewertungen</span>)</span>
+                </div>
+                <small>Google Reviews</small>
+            </div>
+        </div>
+    </section>
+
+    <section class="services" id="services" role="main">
+        <div class="container">
+            <div class="section-header reveal">
+                <p data-i18n="services.subtitle">Unsere Leistungen</p>
+                <h2 data-i18n="services.title">Maßgeschneiderte Lösungen für Ihren Garten</h2>
+            </div>
+            <div class="services-grid">
+                <article class="service-card reveal">
+                    <img src="https://kimi-web-img.moonshot.cn/img/dpgardendesign.co.uk/71735d8127ad64d4c3726af479eab1fdf8cc645b.jpg" alt="Moderne Gartengestaltung mit Steinplatten und Bepflanzung" class="service-image" loading="lazy" width="400" height="250">
+                    <div class="service-content">
+                        <div class="service-icon" aria-hidden="true">🎨</div>
+                        <h3 data-i18n="services.design.title">Gartengestaltung</h3>
+                        <p data-i18n="services.design.desc">Kreative Konzepte und moderne Designs, die Ihren Garten in einen einzigartigen Lebensraum verwandeln.</p>
+                    </div>
+                </article>
+                <article class="service-card reveal">
+                    <img src="https://kimi-web-img.moonshot.cn/img/jmtlawncare.ca/1b70e44191821522e1ba151c0b34421312d4f429.jpg" alt="Professionelle Gartenpflege und Rasenmähen" class="service-image" loading="lazy" width="400" height="250">
+                    <div class="service-content">
+                        <div class="service-icon" aria-hidden="true">✂️</div>
+                        <h3 data-i18n="services.maintenance.title">Gartenpflege</h3>
+                        <p data-i18n="services.maintenance.desc">Regelmäßige Pflege und Wartung, damit Ihr Garten das ganze Jahr über gepflegt aussieht.</p>
+                    </div>
+                </article>
+                <article class="service-card reveal">
+                    <img src="https://kimi-web-img.moonshot.cn/img/archello.s3.eu-central-1.amazonaws.com/fac879cea911621363efe995bc386180c150c4a3.jpg" alt="Luxuriöse Terrassengestaltung mit moderner Architektur" class="service-image" loading="lazy" width="400" height="250">
+                    <div class="service-content">
+                        <div class="service-icon" aria-hidden="true">🏡</div>
+                        <h3 data-i18n="services.terrace.title">Terrassen & Wege</h3>
+                        <p data-i18n="services.terrace.desc">Professionelle Pflasterarbeiten und Terrassenbau für elegante Außenbereiche.</p>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <section class="process" id="process">
+        <div class="container">
+            <div class="section-header reveal">
+                <p data-i18n="process.subtitle">Wie wir arbeiten</p>
+                <h2 data-i18n="process.title">Von der Vision zur Realität</h2>
+            </div>
+            <div class="process-timeline" role="list">
+                <div class="process-step reveal" role="listitem">
+                    <div class="step-number">01</div>
+                    <h3 data-i18n="process.step1.title">Beratung</h3>
+                    <p data-i18n="process.step1.desc">Vor-Ort-Termin in Hockenheim und Umgebung. Wir besprechen Ihre Wünsche und analysieren den Garten.</p>
+                </div>
+                <div class="process-step reveal" role="listitem">
+                    <div class="step-number">02</div>
+                    <h3 data-i18n="process.step2.title">Konzept</h3>
+                    <p data-i18n="process.step2.desc">Individuelle Planung mit modernen Designvorschlägen und detailliertem Kostenvoranschlag.</p>
+                </div>
+                <div class="process-step reveal" role="listitem">
+                    <div class="step-number">03</div>
+                    <h3 data-i18n="process.step3.title">Umsetzung</h3>
+                    <p data-i18n="process.step3.desc">Fachgerechte Ausführung durch erfahrene Landschaftsgärtner mit Festpreisgarantie.</p>
+                </div>
+                <div class="process-step reveal" role="listitem">
+                    <div class="step-number">04</div>
+                    <h3 data-i18n="process.step4.title">Pflege</h3>
+                    <p data-i18n="process.step4.desc">Kontinuierliche Betreuung und Wartung für langanhaltende Schönheit.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="why-us" id="why-us">
+        <div class="container">
+            <h2 class="reveal" data-i18n="whyUs.title">Warum Garten-und Landschaftsbau?</h2>
+            <div class="features-grid">
+                <div class="feature reveal">
+                    <div class="feature-icon" aria-hidden="true">🏆</div>
+                    <h3 data-i18n="whyUs.experience.title">10+ Jahre Erfahrung</h3>
+                    <p data-i18n="whyUs.experience.desc">Langjährige Expertise in der Region Baden-Württemberg mit zufriedenen Kunden.</p>
+                </div>
+                <div class="feature reveal">
+                    <div class="feature-icon" aria-hidden="true">💶</div>
+                    <h3 data-i18n="whyUs.price.title">Festpreisgarantie</h3>
+                    <p data-i18n="whyUs.price.desc">Transparente Kosten von Anfang an. Keine versteckten Gebühren, keine Überraschungen.</p>
+                </div>
+                <div class="feature reveal">
+                    <div class="feature-icon" aria-hidden="true">🎨</div>
+                    <h3 data-i18n="whyUs.creative.title">Kreativ & Modern</h3>
+                    <p data-i18n="whyUs.creative.desc">Zeitgemäße Designs, die Funktionalität und Ästhetik perfekt verbinden.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="contact-wrapper">
+                <div class="contact-info reveal">
+                    <h2 data-i18n="contact.title">Kontaktieren Sie uns</h2>
+                    <p style="margin-bottom: 2rem; font-size: 1.125rem;" data-i18n="contact.subtitle">Bereit für Ihren Traumgarten? Wir sind für Sie da in Hockenheim und im Umkreis von 25 km.</p>
+                    <div class="info-card">
+                        <div class="info-icon" aria-hidden="true">📍</div>
+                        <div>
+                            <strong data-i18n="contact.address.label">Adresse</strong>
+                            <p>Gabelsbergerstraße 33<br>68766 Hockenheim<br>Baden-Württemberg, DE</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon" aria-hidden="true">📞</div>
+                        <div>
+                            <strong data-i18n="contact.phone.label">Telefon</strong>
+                            <p><a href="tel:+4915752680641" style="color: inherit; text-decoration: none; font-weight: 600;">01575 2680641</a></p>
+                            <small data-i18n="contact.hours">Mo-Fr 08:00-18:00 Uhr</small>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <div class="info-icon" aria-hidden="true">🚗</div>
+                        <div>
+                            <strong data-i18n="contact.serviceArea.label">Service-Gebiet</strong>
+                            <p data-i18n="contact.serviceArea.desc">25 km Radius<br>Hockenheim, Schwetzingen, Walldorf</p>
+                        </div>
+                    </div>
+                    <form class="contact-form" name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" action="/success.html">
+                        <input type="hidden" name="form-name" value="contact">
+                        <input type="hidden" name="subject" value="Neue Kontaktanfrage von Website">
+                        <p class="honeypot">
+                            <label>Don't fill this out if you're human: <input name="bot-field"></label>
+                        </p>
+                        <div class="form-group">
+                            <label for="name" data-i18n="form.name">Name *</label>
+                            <input type="text" id="name" name="name" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-i18n="form.email">E-Mail *</label>
+                            <input type="email" id="email" name="email" required aria-required="true">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" data-i18n="form.phone">Telefon</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="service" data-i18n="form.service.label">Gewünschte Leistung</label>
+                            <select id="service" name="service">
+                                <option value="" data-i18n="form.service.select">Bitte wählen</option>
+                                <option value="gestaltung" data-i18n="form.service.design">Gartengestaltung</option>
+                                <option value="pflege" data-i18n="form.service.maintenance">Gartenpflege</option>
+                                <option value="terrasse" data-i18n="form.service.terrace">Terrassenbau</option>
+                                <option value="sonstiges" data-i18n="form.service.other">Sonstiges</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-i18n="form.message">Nachricht *</label>
+                            <textarea id="message" name="message" rows="4" required aria-required="true"></textarea>
+                        </div>
+                        <button type="submit" class="btn" style="width: 100%;" data-i18n="form.submit">Nachricht senden</button>
+                        <p style="margin-top: 1rem; font-size: 0.875rem; color: #666;" data-i18n="form.privacy">Mit dem Absenden akzeptieren Sie unsere Datenschutzbestimmungen.</p>
+                    </form>
+                </div>
+                <div class="map-container reveal" role="region" aria-label="Standortkarte">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d220.47893396561133!2d8.551652681980935!3d49.3263655740768!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4797b9f9723ecf11%3A0xdce5bf27020f61c0!2sGarten-und%20Landschaftsbau!5e0!3m2!1sen!2sde!4v1770553075183!5m2!1sen!2sde" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Standort Garten-und Landschaftsbau Hockenheim"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer role="contentinfo">
+        <div class="container">
+            <div class="footer-links">
+                <a href="/impressum" data-i18n="footer.imprint">Impressum</a>
+                <a href="/datenschutz" data-i18n="footer.privacy">Datenschutz</a>
+                <a href="#contact" data-i18n="footer.contact">Kontakt</a>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Garten-und Landschaftsbau. <span data-i18n="footer.rights">Alle Rechte vorbehalten.</span></p>
+                <p>Gabelsbergerstraße 33, 68766 Hockenheim</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const translations = {
+            de: {
+                "nav.services": "Leistungen", "nav.process": "Ablauf", "nav.whyUs": "Warum wir", "nav.contact": "Kontakt",
+                "hero.tag": "10+ Jahre Erfahrung in Hockenheim",
+                "hero.title": "Ihr Garten, unsere Leidenschaft",
+                "hero.description": "Professioneller Garten- und Landschaftsbau mit Festpreisgarantie. Wir verwandeln Ihre Außenanlagen in moderne, kreative Wohlfühloasen.",
+                "hero.ctaCall": "Jetzt anrufen", "hero.ctaConsult": "Beratungstermin",
+                "hero.ratingTitle": "Bewertung", "hero.reviews": "Bewertungen",
+                "services.subtitle": "Unsere Leistungen",
+                "services.title": "Maßgeschneiderte Lösungen für Ihren Garten",
+                "services.design.title": "Gartengestaltung",
+                "services.design.desc": "Kreative Konzepte und moderne Designs, die Ihren Garten in einen einzigartigen Lebensraum verwandeln.",
+                "services.maintenance.title": "Gartenpflege",
+                "services.maintenance.desc": "Regelmäßige Pflege und Wartung, damit Ihr Garten das ganze Jahr über gepflegt aussieht.",
+                "services.terrace.title": "Terrassen & Wege",
+                "services.terrace.desc": "Professionelle Pflasterarbeiten und Terrassenbau für elegante Außenbereiche.",
+                "process.subtitle": "Wie wir arbeiten",
+                "process.title": "Von der Vision zur Realität",
+                "process.step1.title": "Beratung",
+                "process.step1.desc": "Vor-Ort-Termin in Hockenheim und Umgebung. Wir besprechen Ihre Wünsche und analysieren den Garten.",
+                "process.step2.title": "Konzept",
+                "process.step2.desc": "Individuelle Planung mit modernen Designvorschlägen und detailliertem Kostenvoranschlag.",
+                "process.step3.title": "Umsetzung",
+                "process.step3.desc": "Fachgerechte Ausführung durch erfahrene Landschaftsgärtner mit Festpreisgarantie.",
+                "process.step4.title": "Pflege",
+                "process.step4.desc": "Kontinuierliche Betreuung und Wartung für langanhaltende Schönheit.",
+                "whyUs.title": "Warum Garten-und Landschaftsbau?",
+                "whyUs.experience.title": "10+ Jahre Erfahrung",
+                "whyUs.experience.desc": "Langjährige Expertise in der Region Baden-Württemberg mit zufriedenen Kunden.",
+                "whyUs.price.title": "Festpreisgarantie",
+                "whyUs.price.desc": "Transparente Kosten von Anfang an. Keine versteckten Gebühren, keine Überraschungen.",
+                "whyUs.creative.title": "Kreativ & Modern",
+                "whyUs.creative.desc": "Zeitgemäße Designs, die Funktionalität und Ästhetik perfekt verbinden.",
+                "contact.title": "Kontaktieren Sie uns",
+                "contact.subtitle": "Bereit für Ihren Traumgarten? Wir sind für Sie da in Hockenheim und im Umkreis von 25 km.",
+                "contact.address.label": "Adresse",
+                "contact.phone.label": "Telefon",
+                "contact.hours": "Mo-Fr 08:00-18:00 Uhr",
+                "contact.serviceArea.label": "Service-Gebiet",
+                "contact.serviceArea.desc": "25 km Radius<br>Hockenheim, Schwetzingen, Walldorf",
+                "form.name": "Name *",
+                "form.email": "E-Mail *",
+                "form.phone": "Telefon",
+                "form.service.label": "Gewünschte Leistung",
+                "form.service.select": "Bitte wählen",
+                "form.service.design": "Gartengestaltung",
+                "form.service.maintenance": "Gartenpflege",
+                "form.service.terrace": "Terrassenbau",
+                "form.service.other": "Sonstiges",
+                "form.message": "Nachricht *",
+                "form.submit": "Nachricht senden",
+                "form.privacy": "Mit dem Absenden akzeptieren Sie unsere Datenschutzbestimmungen.",
+                "footer.imprint": "Impressum",
+                "footer.privacy": "Datenschutz",
+                "footer.contact": "Kontakt",
+                "footer.rights": "Alle Rechte vorbehalten."
+            },
+            en: {
+                "nav.services": "Services", "nav.process": "Process", "nav.whyUs": "Why Us", "nav.contact": "Contact",
+                "hero.tag": "10+ Years Experience in Hockenheim",
+                "hero.title": "Your Garden, Our Passion",
+                "hero.description": "Professional garden and landscaping with fixed price guarantee. We transform your outdoor spaces into modern, creative oases.",
+                "hero.ctaCall": "Call Now", "hero.ctaConsult": "Book Consultation",
+                "hero.ratingTitle": "Rating", "hero.reviews": "reviews",
+                "services.subtitle": "Our Services",
+                "services.title": "Tailored Solutions for Your Garden",
+                "services.design.title": "Garden Design",
+                "services.design.desc": "Creative concepts and modern designs that transform your garden into a unique living space.",
+                "services.maintenance.title": "Garden Maintenance",
+                "services.maintenance.desc": "Regular care and maintenance to keep your garden looking pristine all year round.",
+                "services.terrace.title": "Terraces & Paths",
+                "services.terrace.desc": "Professional paving and terrace construction for elegant outdoor areas.",
+                "process.subtitle": "How We Work",
+                "process.title": "From Vision to Reality",
+                "process.step1.title": "Consultation",
+                "process.step1.desc": "On-site appointment in Hockenheim and surrounding areas. We discuss your wishes and analyze the garden.",
+                "process.step2.title": "Concept",
+                "process.step2.desc": "Individual planning with modern design proposals and detailed cost estimate.",
+                "process.step3.title": "Implementation",
+                "process.step3.desc": "Professional execution by experienced landscape gardeners with fixed price guarantee.",
+                "process.step4.title": "Care",
+                "process.step4.desc": "Continuous support and maintenance for lasting beauty.",
+                "whyUs.title": "Why Garten-und Landschaftsbau?",
+                "whyUs.experience.title": "10+ Years Experience",
+                "whyUs.experience.desc": "Long-standing expertise in the Baden-Württemberg region with satisfied customers.",
+                "whyUs.price.title": "Fixed Price Guarantee",
+                "whyUs.price.desc": "Transparent costs from the start. No hidden fees, no surprises.",
+                "whyUs.creative.title": "Creative & Modern",
+                "whyUs.creative.desc": "Contemporary designs that perfectly combine functionality and aesthetics.",
+                "contact.title": "Contact Us",
+                "contact.subtitle": "Ready for your dream garden? We are here for you in Hockenheim and within a 25 km radius.",
+                "contact.address.label": "Address",
+                "contact.phone.label": "Phone",
+                "contact.hours": "Mon-Fri 08:00-18:00",
+                "contact.serviceArea.label": "Service Area",
+                "contact.serviceArea.desc": "25 km radius<br>Hockenheim, Schwetzingen, Walldorf",
+                "form.name": "Name *",
+                "form.email": "Email *",
+                "form.phone": "Phone",
+                "form.service.label": "Desired Service",
+                "form.service.select": "Please select",
+                "form.service.design": "Garden Design",
+                "form.service.maintenance": "Garden Maintenance",
+                "form.service.terrace": "Terrace Construction",
+                "form.service.other": "Other",
+                "form.message": "Message *",
+                "form.submit": "Send Message",
+                "form.privacy": "By submitting, you accept our privacy policy.",
+                "footer.imprint": "Legal Notice",
+                "footer.privacy": "Privacy Policy",
+                "footer.contact": "Contact",
+                "footer.rights": "All rights reserved."
+            }
+        };
+
+        let currentLang = 'de';
+        
+        function toggleLanguage() {
+            currentLang = currentLang === 'de' ? 'en' : 'de';
+            document.getElementById('currentLang').textContent = currentLang.toUpperCase();
+            document.documentElement.lang = currentLang === 'de' ? 'de' : 'en';
+            
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[currentLang] && translations[currentLang][key]) {
+                    element.innerHTML = translations[currentLang][key];
+                }
+            });
+            
+            localStorage.setItem('preferredLanguage', currentLang);
+        }
+
+        document.addEventListener('DOMContentLoaded', () => {
+            const saved = localStorage.getItem('preferredLanguage');
+            if (saved && saved !== currentLang) toggleLanguage();
+        });
+
+        function toggleMobileMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        window.addEventListener('scroll', () => {
+            document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+        });
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('active'); });
+        }, { threshold: 0.1 });
+        
+        document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+       
+    </script>
+</body>
+</html>
